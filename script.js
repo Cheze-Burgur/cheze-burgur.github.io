@@ -261,7 +261,7 @@ class Portfolio {
 const projects = [
     {
         title: "BatPU Emulator",
-        version: "1.7",
+        version: "2.01",
         description: "A browser-based CPU emulator with an assembler, register and memory displays, I/O devices, and debugging controls.",
 
         image: "https://github.com/Cheze-Burgur/BatPU-Emulator---Web-Port/raw/main/images/readme/readme-main.png",
@@ -282,6 +282,26 @@ const projects = [
         featured: true,
         status: "Featured",
         contributions: true
+    },
+
+    {
+        title: "Periodic Table",
+        description: "A periodic table with lots of information",
+
+        symbol: "⚛️",
+
+        tags: [
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ],
+
+        github:
+            "https://github.com/Cheze-Burgur/Periodic-Table",
+
+        demo: "https://cheze-burgur.github.io/Periodic-Table/",
+
+        featured: true
     },
 
     {
